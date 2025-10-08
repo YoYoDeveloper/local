@@ -1,0 +1,15 @@
+{
+    "CurrentWebServer":  "none",
+    "PHPVersions":  [
+                        "7.4",
+                        "8.0",
+                        "8.1",
+                        "8.2",
+                        "8.3"
+                    ],
+    "CurrentPHPVersion":  "8.1",
+    "MariaDBPath":  ".\\bin\\mariadb",
+    "ApachePath":  ".\\bin\\apache",
+    "PHPBasePath":  ".\\bin\\php",
+    "NginxPath":  ".\\bin\\nginx"
+}
